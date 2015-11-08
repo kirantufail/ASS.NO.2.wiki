@@ -50,13 +50,18 @@ public class A
 
 {
 
+
 public void msg()
+
 
 {
 
+
 System.out.println("Hello");
 
+
 }
+
 
 }
 
@@ -71,9 +76,14 @@ package pack;
 public class A {
 protected void msg()
 
+
 {
 
-System.out.println("Hello"); }
+
+System.out.println("Hello");
+
+ }
+
 }
 
 2)Non Access Modifier
@@ -124,11 +134,19 @@ Syntax of default constructor:
 
 Example of default constructor:
 class Bike1 {
-Bike1() { System.out.println("Bike is created");
+
+Bike1()
+
+ { 
+ 
+System.out.println("Bike is created");
 
 }
-public static void main(String args[]) {
+public static void main(String args[]) 
+{
+
 Bike1 b=new Bike1();
+
 }
 
 *Explanation:
@@ -140,21 +158,46 @@ In the above class,we are not creating any constructor so compiler provides you 
 A constructor that have parameters is known as parameterized constructor. Parameterized constructor is used to provide different values to the distinct objects.
 
 Example:
-class Student4 {
+class Student4
+ {
+
 
 int id;
 
+
 String name;
 
-Student4(int i,String n) {
+
+Student4(int i,String n)
+
+ {
+
+
 id = i;
+
 name = n;
+
 }
-void display(){System.out.println(id+" "+name); }
-public static void main(String args[]){
+
+void display()
+{
+
+System.out.println(id+" "+name);
+
+ }
+
+public static void main(String args[])
+
+{
+
 Student4 s1 = new Student4(111,"Karan");
+
 Student4 s2 = new Student4(222,"Aryan");
+
 s1.display();
+
 s2.display();
+
 }
+
 }
